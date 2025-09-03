@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.learn" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/my</item>
+        <item name="colorPrimaryVariant">@color/my</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_200</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/my</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <!-- Dark Mode -->
+    <style name="screen">
+        <item name="android:background">@color/black</item>
+    </style>
+    <style name="text">
+        <item name="android:textColor">@color/my</item>
+    </style>
+</resources>
